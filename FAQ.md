@@ -7,7 +7,7 @@ blacklist:
   - "ZOMBIE"
 ```
 
-However, if the Mob is not a creature (here), such as a chicken. you have to set monsters-only to false as shown here:
+However, if the Mob is not a creature ([here](https://github.com/Tofpu/MobPreventer/wiki/FAQ#how-do-i-know-if-the-mob-is-a-creature-or-not)), such as a chicken. you have to set monsters-only to false as shown here:
 ```
 monsters-only: false
 ```
@@ -29,7 +29,7 @@ we would add "ZOMBIE" to the whitelist list as shown here:
   - "ZOMBIE"
 ```
 
-However, if the Mob is not a creature (here), such as a chicken. you have to set monsters-only to false as shown here:
+However, if the Mob is not a creature ([here](https://github.com/Tofpu/MobPreventer/wiki/FAQ#how-do-i-know-if-the-mob-is-a-creature-or-not)), such as a chicken. you have to set monsters-only to false as shown here:
 ```
 monsters-only: false
 ```
